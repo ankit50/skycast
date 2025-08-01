@@ -4,7 +4,7 @@ import logo from "../app/assets/logo.png";
 
 const Footer = () => {
   return (
-    <footer className="w-full bg-gray-900 text-white py-6 mt-10">
+    <footer className="w-fullborder-b backdrop-blur py-2 supports-[backdrop-filter]:backdrop-blur bg-background/60">
       <div className="container mx-auto flex flex-col items-center justify-center px-4">
         {/* Logo */}
         <div className="flex items-center gap-2">

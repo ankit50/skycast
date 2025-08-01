@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import Footer from "@/components/Footer";
+import Header from "@/components/Header";
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -34,9 +35,13 @@ export default function RootLayout({ children }: RootLayoutProps) {
             enableSystem
             disableTransitionOnChange
           >
-            {children}
+            <Header />
+            <main className="min-h-screen container mx-auto px-4 py-8">
+              {children}
+            </main>
+            <Footer />
+            <div className="bg-gradient-to-br from-background to-muted"></div>
           </ThemeProvider>
-          <Footer />
         </body>
       </html>
     </>
