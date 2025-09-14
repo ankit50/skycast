@@ -4,6 +4,7 @@ import HourlyTemperature from "@/components/HourlyTemperature";
 import WeatherSkeleton from "@/components/LoadingSkeletion";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
+import WeatherDetails from "@/components/WeatherDetails";
 import { useGeoLocation } from "@/hooks/useGeoLocation";
 import {
   useForecastQuery,
@@ -117,7 +118,9 @@ export default function Home() {
           <HourlyTemperature data={forecastQuery.data} />
         </div>
 
-        <div></div>
+        <div>
+          <WeatherDetails data={weatherQuery.data} />
+        </div>
       </div>
     </div>
   );
