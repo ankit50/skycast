@@ -1,4 +1,5 @@
 "use client";
+import CurrentWeather from "@/components/CurrentWeather";
 import WeatherSkeleton from "@/components/LoadingSkeletion";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
@@ -105,7 +106,17 @@ export default function Home() {
         </Button>
       </div>
 
-      {/* Currrent an dhourly weather */}
+      {/* Currrent and hourly weather */}
+      <div className="grid gap-6">
+        <div>
+          <CurrentWeather
+            data={weatherQuery.data}
+            locationName={locationName}
+          />
+        </div>
+
+        <div></div>
+      </div>
     </div>
   );
 }
