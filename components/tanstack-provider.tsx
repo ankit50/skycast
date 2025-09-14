@@ -7,7 +7,19 @@ interface TanstackProviderProps {
 }
 
 export const TanstackProvider = ({ children }: TanstackProviderProps) => {
-  const [queryClient] = useState(() => new QueryClient());
+  const [queryClient] = useState(
+    () =>
+      new QueryClient({
+        defaultOptions: {
+          queries: {
+            staleTime: 5 * 60 * 1000, //5 minutes
+            gcTime: 10 * 60 * 1000, //10 minutes
+            retry: false,
+            refetchOnWindowFocus: false,
+          },
+        },
+      })
+  );
   return (
     <QueryClientProvider client={queryClient}>{children}</QueryClientProvider>
   );
