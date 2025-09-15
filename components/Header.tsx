@@ -3,6 +3,7 @@ import { Moon, Sun } from "lucide-react";
 import { useTheme } from "next-themes";
 import Link from "next/link";
 import React, { useEffect, useState } from "react";
+import CitySearch from "./CitySearch";
 
 const Header = () => {
   const { theme, setTheme } = useTheme();
@@ -22,6 +23,8 @@ const Header = () => {
             <img src={"/logooo.png"} alt="skycast logo" className="h-14" />
           )}
         </Link>
+
+        <CitySearch />
 
         {mounted && (
           <div
