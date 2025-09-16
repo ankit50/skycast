@@ -20,6 +20,7 @@ const CitySearch = () => {
   const { data: locations, isLoading } = useLocationSearch(query);
   const handleSelect = (cityData: string) => {
     const [lat, lon, name, country] = cityData.split("|");
+    setOpen(false);
     router.push(`/city/${name}??lat=${lat}&lon=${lon}`);
   };
   return (
