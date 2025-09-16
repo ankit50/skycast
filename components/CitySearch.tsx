@@ -56,10 +56,6 @@ const CitySearch = () => {
             <CommandEmpty>No Cities found...</CommandEmpty>
           )}
 
-          <CommandGroup heading="Favourites">
-            <CommandItem>Calendar</CommandItem>
-          </CommandGroup>
-
           {/* Search History Section */}
           {history.length > 0 && (
             <>
